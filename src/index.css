@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; margin: 0; overflow: hidden; -webkit-font-smoothing: antialiased; }
+  html { overflow: hidden; }
+  * { box-sizing: border-box; }
+}
+
+@layer components {
+  .word-editor h1 { font-size: 2em; font-weight: 700; margin: 0.5em 0; line-height: 1.2; }
+  .word-editor h2 { font-size: 1.5em; font-weight: 700; margin: 0.5em 0; line-height: 1.2; }
+  .word-editor h3 { font-size: 1.17em; font-weight: 600; margin: 0.5em 0; }
+  .word-editor h4 { font-size: 1em; font-weight: 600; margin: 0.5em 0; }
+  .word-editor h5 { font-size: 0.83em; font-weight: 600; margin: 0.5em 0; }
+  .word-editor h6 { font-size: 0.67em; font-weight: 600; margin: 0.5em 0; }
+  .word-editor p { margin: 0.5em 0; }
+  .word-editor ul { list-style: disc; padding-left: 1.5em; margin: 0.5em 0; }
+  .word-editor ol { list-style: decimal; padding-left: 1.5em; margin: 0.5em 0; }
+  .word-editor a { color: #2563eb; text-decoration: underline; }
+  .word-editor img { max-width: 100%; height: auto; }
+  .word-editor table { border-collapse: collapse; width: 100%; margin: 0.5em 0; }
+  .word-editor td, .word-editor th { border: 1px solid #cbd5e1; padding: 6px 8px; }
+  .word-editor th { background: #f1f5f9; font-weight: 600; }
+  .word-editor blockquote { border-left: 3px solid #cbd5e1; padding-left: 1em; margin: 0.5em 0; color: #64748b; }
+  .word-editor hr { border: none; border-top: 1px solid #cbd5e1; margin: 1em 0; }
+  .word-editor code { font-family: monospace; background: #f1f5f9; padding: 1px 4px; border-radius: 3px; }
+  .word-editor pre { background: #f1f5f9; padding: 0.75em; border-radius: 6px; overflow-x: auto; }
+  .word-editor:focus { outline: none; }
+}
+
+.touch-none { touch-action: none; -webkit-user-select: none; user-select: none; }
