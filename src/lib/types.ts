@@ -19,7 +19,7 @@ export interface SheetDocData { sheets: SheetData[]; activeSheet: string; }
 export interface SheetData { id: string; name: string; tabColor?: string; rows: number; cols: number; cells: Record<string, CellData>; colWidths: Record<number, number>; rowHeights: Record<number, number>; frozenRows: number; frozenCols: number; }
 export interface CellData { v: string; f?: string; style?: CellStyle; }
 export interface CellStyle { bold?: boolean; italic?: boolean; underline?: boolean; strike?: boolean; align?: 'left' | 'center' | 'right'; valign?: 'top' | 'middle' | 'bottom'; fontFamily?: string; fontSize?: number; color?: string; bg?: string; wrap?: boolean; numberFormat?: string; border?: { top?: string; right?: string; bottom?: string; left?: string }; }
-export interface ChartDef { id: string; type: 'bar' | 'line' | 'pie' | 'area' | 'scatter'; title: string; sheetId: string; range: string; }
+export interface ChartDef { id: string; type: 'bar' | 'line' | 'pie' | 'area' | 'scatter' | 'radar'; title: string; sheetId: string; range: string; }
 export interface AppSettings { theme: ThemeId; autoSave: boolean; autoSaveInterval: number; spellCheck: boolean; showStatusBar: boolean; defaultFont: string; defaultFontSize: number; language: string; }
 export interface DrawingStroke { id: string; tool: 'pen' | 'highlighter' | 'eraser'; color: string; width: number; points: { x: number; y: number }[]; }
 
